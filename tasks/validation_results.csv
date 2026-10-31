@@ -1,0 +1,4 @@
+Rank,Model,Accuracy,F1
+1,Logistic Regression,0.9,0.8571428571428571
+2,kNN,0.7,0.625
+3,Decision Tree,0.65,0.5333333333333333
